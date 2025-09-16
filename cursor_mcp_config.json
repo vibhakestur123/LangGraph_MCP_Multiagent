@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "marketing-analytics-mcp": {
+      "command": "python",
+      "args": [
+        "/Users/vibhakestur/Downloads/LangGraph_MCP/mcp_server_standalone.py"
+      ],
+      "env": {
+        "DATABRICKS_TOKEN": "your_databricks_token_here",
+        "DATABRICKS_URL": "https://your-databricks-workspace.cloud.databricks.com",
+        "ANTHROPIC_API_KEY": "your_anthropic_api_key_here"
+      }
+    }
+  }
+}
+
+
+
